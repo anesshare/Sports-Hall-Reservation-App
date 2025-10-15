@@ -1,0 +1,34 @@
+
+Ime: anes
+Prezime: sarukic
+Email: anesshare@gmail.com
+Ime kluba: FK MASHINA
+Password: anes
+Sport: Kosarka
+Tip: Admin
+----------------------
+Ime: demir
+Prezime: Nicevic
+Email: dn@gmail.com
+Ime kluba: Liverpoila
+Password: 123
+Sport: Odbojka
+Tip: Korisnik
+----------------------
+Ime: Selma
+Prezime: Dzankovic
+Email: selma@gmail.com
+Ime kluba: OFK SELMA
+Password: selma
+Sport: Futsal
+Tip: Korisnik
+----------------------
+Ime: Ulfeta
+Prezime: Marovac
+Email: umarovac@np.ac.rs
+Zakazan termin: OK ULFETA, Datum: 2024-12-18, Zakazano: 2024-12-10 15:13:54
+Ime kluba: OK ULFETA
+Password: 123
+Sport: Odbojka
+Tip: Korisnik
+----------------------

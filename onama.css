@@ -1,0 +1,135 @@
+/* Zajednički stilovi za navigaciju i footer */
+
+/* Resetovanje stilova */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Parkinsans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+/* Navigacija */
+.nav {
+    top: 0;
+    position: sticky;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: black; /* Dodajemo tamnu pozadinu */
+}
+
+.lista {
+    width: 40%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style-type: none;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.navli a {
+    padding: 10px;
+}
+
+.navli a:hover {
+    background-color: white;
+    color: black;
+    transition: 1s;
+    border-radius: 20px;
+}
+
+/* Logo */
+.logo {
+    width: 100px;
+    height: 80%;
+}
+
+/* Dugme za logovanje */
+.logBtn {
+    padding: 10px;
+    width: 100px;
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+}
+
+.logBtn:hover {
+    background-color: white;
+    color: black;
+    transition: 1s;
+}
+
+/* Main */
+.main {
+    width: 100%;
+    height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background-size: cover;
+    text-align: center;
+    background-color: bisque;
+
+}
+/* Footer */
+.footer {
+    position: relative;
+    bottom: 0;
+    background-color: black;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 10px;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.footer-section p, .footer-section a {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ccc;
+}
+.footer-section a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #444;
+    margin-top: 10px;
+}
+.slk{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}

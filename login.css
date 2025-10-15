@@ -1,0 +1,160 @@
+/* Resetovanje stilova */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Parkinsans", sans-serif;
+}
+
+/* Navigacija */
+.nav {
+    top: 0;
+    position: sticky;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: black;
+}
+
+.lista {
+    width: 40%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style-type: none;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.navli a {
+    padding: 10px;
+}
+
+.navli a:hover {
+    background-color: white;
+    color: black;
+    transition: 1s;
+    border-radius: 20px;
+}
+
+/* Logo */
+.logo {
+    width: 100px;
+    height: 80%;
+}
+
+/* Dugme za logovanje */
+.logBtn {
+    padding: 10px;
+    width: 100px;
+    border: 1px solid white;
+    background-color: black;
+    color: white;
+}
+
+.logBtn:hover {
+    background-color: white;
+    color: black;
+    transition: 1s;
+}
+
+.logindiv{
+    width: 100%;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+}
+.forma{
+    width: 500px;
+    height: 500px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    background-image: url('https://t3.ftcdn.net/jpg/05/70/06/64/360_F_570066449_SS8sx5K4ZsYXCcXvR014q2prysMs1kf2.jpg');
+}
+input{
+    padding: 10px;
+    width: 70%;
+    border: none;
+    border-bottom: 1px solid black;
+    border-radius: 10px;
+}
+.reg{
+    color: blanchedalmond;
+    font-weight: bolder;
+}
+.signinBtn{
+    width: 30%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+.signinBtn:hover{
+    color: black;
+    background-color:white;
+    transition: 1s;
+}
+/* Footer */
+.footer {
+    position: relative;
+    bottom: 0;
+    background-color: black;
+    color: #fff;
+    padding: 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 10px;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.footer-section p, .footer-section a {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.footer-section a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #444;
+    margin-top: 10px;
+}
